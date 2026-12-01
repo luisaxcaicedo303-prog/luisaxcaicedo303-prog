@@ -34,7 +34,6 @@ Soy estudiante de <strong>Ingeniería de Sistemas</strong> y de la técnica en <
 
 ## ✦ Tecnologías
 
-<p align="center">
   <img src="./technology-stack.svg" width="960" alt="Tecnologías de Luisa Caicedo" />
 </p>
 

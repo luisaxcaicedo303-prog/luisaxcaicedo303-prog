@@ -10,7 +10,7 @@
   <a href="https://luisaxcaicedo303-prog.github.io/PortafolioWeb/"><img src="https://img.shields.io/badge/☾_Mi_Portafolio-7C3AED?style=for-the-badge" alt="Portafolio"></a>
   <a href="https://www.linkedin.com/in/luisa-fernanda-caicedo-b798a1407/"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:luisacaicedo.dev@gmail.com"><img src="https://img.shields.io/badge/Email-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
- 
+  <img src="https://komarev.com/ghpvc/?username=luisaxcaicedo303-prog&label=Visitas&color=818CF8&style=for-the-badge" alt="Visitas">
 </p>
 
 </div>
@@ -86,13 +86,9 @@ Soy estudiante de <strong>Ingeniería de Sistemas</strong> y de la técnica en <
 
 ## ☾ Actividad de contribuciones
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisaxcaicedo303-prog/luisaxcaicedo303-prog/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luisaxcaicedo303-prog/luisaxcaicedo303-prog/output/pacman-contribution-graph.svg">
-    <img alt="Actividad de contribuciones de Luisa en modo Pac-Man" src="https://raw.githubusercontent.com/luisaxcaicedo303-prog/luisaxcaicedo303-prog/output/pacman-contribution-graph.svg">
-  </picture>
-</div>
+<p align="center">
+  <img src="./actividad-sol-luna.svg" width="100%" alt="Actividad de contribuciones de Luisa: una luna que se come las estrellas y un sol que las enciende">
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,100:A78BFA&height=3&section=header" width="100%">
 

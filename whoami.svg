@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="t d">
+<title id="t">Luisa Caicedo · whoami</title>
+<desc id="d">Tarjeta de perfil de Luisa Caicedo con la constelación de Libra y una luna.</desc>
+<defs>
+  <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B0824"/><stop offset="1" stop-color="#171245"/></linearGradient>
+  <radialGradient id="neb" cx=".82" cy=".45" r=".45"><stop stop-color="#7C3AED" stop-opacity=".35"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+  <radialGradient id="neb2" cx=".05" cy="1" r=".5"><stop stop-color="#2563EB" stop-opacity=".25"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+  <linearGradient id="borde" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#60A5FA"/></linearGradient>
+  <radialGradient id="luna" cx=".35" cy=".32"><stop stop-color="#FFFFFF"/><stop offset=".55" stop-color="#E2DCFB"/><stop offset="1" stop-color="#8B7FC7"/></radialGradient>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <mask id="creciente"><rect x="820" y="30" width="120" height="120" fill="#fff"/><circle cx="893" cy="76" r="30" fill="#000"/></mask>
+</defs>
+<style>
+  .t{font-family:monospace}
+  .linea{stroke:#A78BFA;stroke-width:1.6;stroke-dasharray:240;stroke-dashoffset:240;animation:dibuja 2.4s ease forwards .6s}
+  @keyframes dibuja{to{stroke-dashoffset:0}}
+  .e{animation:titila 2.6s ease-in-out infinite}
+  @keyframes titila{50%{opacity:.35}}
+</style>
+
+<rect width="960" height="360" rx="18" fill="url(#fondo)"/>
+<rect width="960" height="360" rx="18" fill="url(#neb)"/>
+<rect width="960" height="360" rx="18" fill="url(#neb2)"/>
+<rect x="1" y="1" width="958" height="358" rx="17" fill="none" stroke="url(#borde)" stroke-width="2"/>
+
+<!-- barra: sol y luna -->
+<circle cx="32" cy="32" r="7" fill="#FCD58A"/><circle cx="32" cy="32" r="11" fill="#FCD58A" opacity=".2"/>
+<circle cx="56" cy="32" r="7" fill="#E2DCFB"/><circle cx="59" cy="29" r="6" fill="#0E0A2C"/>
+<text x="78" y="37" class="t" fill="#A9A6D6" font-size="14">luisa-caicedo · perfil · en órbita</text>
+<path d="M24 56H936" stroke="#2E2866"/>
+
+<!-- texto -->
+<text x="50" y="100" class="t" fill="#7DD3FC" font-size="20">❯ whoami</text>
+<text x="50" y="140" class="t" fill="#C4B5FD" font-size="26" font-weight="700">luisa_caicedo</text>
+<text x="50" y="168" class="t" fill="#93C5FD" font-size="18">— Software Developer</text>
+
+<text x="50" y="208" class="t" fill="#7DD3FC" font-size="16">ubicación:</text>
+<text x="190" y="208" class="t" fill="#EEF0FF" font-size="16">Bucaramanga, Colombia</text>
+<text x="50" y="234" class="t" fill="#7DD3FC" font-size="16">misión:</text>
+<text x="190" y="234" class="t" fill="#EEF0FF" font-size="16">crear soluciones de software y aprender constantemente</text>
+
+<text x="50" y="276" class="t" fill="#7DD3FC" font-size="18">❯ ls experiencia/</text>
+<text x="66" y="304" class="t" fill="#A78BFA" font-size="15">desarrollo/</text>
+<text x="230" y="304" class="t" fill="#EEF0FF" font-size="15">Java · Spring Boot · Full Stack</text>
+<text x="66" y="328" class="t" fill="#60A5FA" font-size="15">nube y datos/</text>
+<text x="230" y="328" class="t" fill="#EEF0FF" font-size="15">AWS · MySQL · PostgreSQL · n8n</text>
+
+<!-- luna creciente -->
+<g filter="url(#glow)"><circle cx="880" cy="88" r="34" fill="url(#luna)" mask="url(#creciente)"/></g>
+
+<!-- constelacion de Libra (su sol) -->
+<g>
+  <path class="linea" fill="none" d="M720 150 L800 128 L842 196 L770 230 Z"/>
+  <path class="linea" fill="none" d="M770 230 L740 292 M842 196 L880 268" style="animation-delay:1.6s"/>
+  <g fill="#FFFFFF" filter="url(#glow)">
+    <circle class="e" cx="720" cy="150" r="4"/>
+    <circle class="e" cx="800" cy="128" r="5" style="animation-delay:-.6s"/>
+    <circle class="e" cx="842" cy="196" r="4" style="animation-delay:-1.2s"/>
+    <circle class="e" cx="770" cy="230" r="4.5" style="animation-delay:-1.8s"/>
+    <circle class="e" cx="740" cy="290" r="3" style="animation-delay:-.9s"/>
+    <circle class="e" cx="880" cy="268" r="3" style="animation-delay:-2.1s"/>
+  </g>
+  <text x="790" y="342" class="t" fill="#A9A6D6" font-size="11" text-anchor="middle" letter-spacing="3">LIBRA · MODO SOL Y LUNA</text>
+</g>
+
+<!-- estrellas -->
+<g fill="#FFFFFF">
+  <circle class="e" cx="640" cy="90" r="1.3"/><circle class="e" cx="930" cy="200" r="1.2" style="animation-delay:-1s"/>
+  <circle class="e" cx="690" cy="320" r="1.4" style="animation-delay:-2s"/><circle class="e" cx="600" cy="160" r="1" style="animation-delay:-.5s"/>
+</g>
+</svg>

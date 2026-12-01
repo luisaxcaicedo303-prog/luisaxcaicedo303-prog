@@ -1,0 +1,36 @@
+name: Update GitHub dashboard
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update-dashboard.mjs"
+      - ".github/workflows/update-dashboard.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+      - name: Generate dashboard SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bun scripts/update-dashboard.mjs
+      - name: Commit dashboard
+        run: |
+          if [[ -n "$(git status --porcelain stats-overview.svg stats-activity.svg stats-languages.svg)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add stats-overview.svg stats-activity.svg stats-languages.svg
+            git commit -m "chore: update GitHub dashboard"
+            git push
+          fi

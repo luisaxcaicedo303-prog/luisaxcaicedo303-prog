@@ -10,7 +10,7 @@
   <a href="https://luisaxcaicedo303-prog.github.io/PortafolioWeb/"><img src="https://img.shields.io/badge/☾_Mi_Portafolio-7C3AED?style=for-the-badge" alt="Portafolio"></a>
   <a href="https://www.linkedin.com/in/luisa-fernanda-caicedo-b798a1407/"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:luisacaicedo.dev@gmail.com"><img src="https://img.shields.io/badge/Email-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://komarev.com/ghpvc/?username=luisaxcaicedo303-prog&label=Visitas&color=818CF8&style=for-the-badge" alt="Visitas">
+ 
 </p>
 
 </div>

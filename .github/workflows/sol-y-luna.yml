@@ -21,7 +21,7 @@ jobs:
       - name: Dibujar tarjetas y actividad sol y luna
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: bun update-dashboard.mjs
+        run: bun .github/workflows/update-dashboard.mjs
       - name: Guardar cambios
         run: |
           if [[ -n "$(git status --porcelain *.svg)" ]]; then

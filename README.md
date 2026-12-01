@@ -20,7 +20,7 @@
 ## ☾ Sobre mí
 
 <p align="justify">
-Soy estudiante de <strong>Ingeniería de Sistemas</strong> y de la técnica en <strong>desarrollo de software en Campuslands</strong>, con un fuerte interés por el ecosistema <strong>AWS</strong> y la <strong>ingeniería de datos</strong>. Me apasiona analizar retos complejos para convertirlos en <strong>soluciones prácticas</strong>, bien estructuradas y realmente útiles. Disfruto aprender constantemente, trabajar de forma colaborativa y aportar claridad cuando surgen problemas, sumando cada día nuevas herramientas técnicas y humanas para construir software con propósito.
+Soy estudiante de <strong>Ingeniería de Sistemas</strong> y del técnico en <strong>desarrollo de software en Campuslands</strong>, con un fuerte interés por el ecosistema <strong>AWS</strong> y la <strong>ingeniería de datos</strong>. Me apasiona analizar retos complejos para convertirlos en <strong>soluciones prácticas</strong>, bien estructuradas y realmente útiles. Disfruto aprender constantemente, trabajar de forma colaborativa y aportar claridad cuando surgen problemas, sumando cada día nuevas herramientas técnicas y humanas para construir software con propósito.
 </p>
 
 
